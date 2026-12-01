@@ -185,3 +185,4 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+- [GMapsScraper](https://gmapsscraper.io) — Google Maps scraper: emails, phones, websites to Excel. Chrome extension, JS/Python SDKs, MCP. [GitHub](https://github.com/gmapsscraper/gmapsscraper)
