@@ -132,6 +132,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [Puppeteer Scraper](https://apify.com/apify/puppeteer-scraper?fpr=bbquoh) — Full browser scraping with Puppeteer.
 - [Playwright Scraper](https://apify.com/apify/playwright-scraper?fpr=bbquoh) — Modern browser automation with Playwright.
 - [Beautiful Soup Scraper](https://apify.com/apify/beautiful-soup-scraper?fpr=bbquoh) — Python-based scraper using BeautifulSoup.
+- [Firecrawl](https://www.firecrawl.dev/) - API to search, scrape, and interact with the web for AI agents. Turns any page into clean Markdown or structured JSON, and [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) adds data providers and Firecrawl's own indexes through the same API.
 
 ---
 
