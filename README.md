@@ -93,6 +93,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [Email Finder](https://apify.com/emastra/email-finder?fpr=bbquoh) — Find email addresses from domains.
 - [Company Data Enrichment](https://apify.com/apify/company-enrichment?fpr=bbquoh) — Enrich company data with website, social, and contact info.
 - [Crunchbase Scraper](https://apify.com/george.the.developer/unblockable-crunchbase-scraper-b2b-intelligence-leads?fpr=bbquoh) — Extract startup and funding data from Crunchbase.
+- [Tracking Health Auditor](https://apify.com/zybric/apify-tracking-health-auditor) — Headless audit of `?gclid=` redirect survival, GTM, GA4, Google Ads (`AW-`), Meta Pixel, and Consent Mode v2.
 
 ---
 
@@ -103,6 +104,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [AliExpress Scraper](https://apify.com/epctex/aliexpress-scraper?fpr=bbquoh) — Scrape product data from AliExpress.
 - [eBay Scraper](https://apify.com/dtrungtin/ebay-scraper?fpr=bbquoh) — Extract listings, pricing, and seller data from eBay.
 - [Price Monitor](https://apify.com/apify/monitoring-checker?fpr=bbquoh) — Track price changes across e-commerce sites.
+- [Shopify Store Analyzer](https://apify.com/zybric/shopify-store-analyzer) — Structured Shopify storefront intelligence (theme, apps, product count, wholesale signals) in JSON.
 
 ---
 
@@ -112,6 +114,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [ICO Drops Scraper](https://apify.com/george.the.developer/unblockable-ico-drops-scraper?fpr=bbquoh) — Track cryptocurrency ICO/IDO data.
 - [CoinMarketCap Scraper](https://apify.com/george.the.developer/coinmarketcap-new-coins-scraper?fpr=bbquoh) — Extract cryptocurrency market data.
 - [SEC EDGAR Scraper](https://apify.com/epctex/sec-edgar-scraper?fpr=bbquoh) — Extract SEC filings and financial data.
+- [SEC Form D Funding Scraper](https://apify.com/zybric/sec-form-d-funding-scraper) — Structured extraction of SEC EDGAR Form D private-placement filings for B2B sales and VC tracking.
 
 ---
 
