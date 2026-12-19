@@ -155,6 +155,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [Apify Proxy](https://apify.com/proxy?fpr=bbquoh) — Datacenter, residential, and SERP proxies.
 - [Bright Data](https://brightdata.com/) — Premium proxy network with residential IPs.
 - [Oxylabs](https://oxylabs.io/) — Residential and datacenter proxies.
+- [LundProxy](https://www.lundproxy.com/) — Commercial residential proxies with per-GB and unmetered monthly plans.
 - [ScraperAPI](https://www.scraperapi.com/) — API that handles proxies and CAPTCHAs.
 - [Puppeteer Extra Stealth](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth) — Stealth plugin to avoid bot detection.
 
