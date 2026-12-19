@@ -156,6 +156,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [Bright Data](https://brightdata.com/) — Premium proxy network with residential IPs.
 - [Oxylabs](https://oxylabs.io/) — Residential and datacenter proxies.
 - [ScraperAPI](https://www.scraperapi.com/) — API that handles proxies and CAPTCHAs.
+- [FlashIP](https://www.flaship.com/?r=market) — Global proxy network with 90M+ real exclusive IPs across 195+ countries and regions: static residential, static datacenter, dynamic residential and dynamic mobile.
 - [Puppeteer Extra Stealth](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth) — Stealth plugin to avoid bot detection.
 
 ---
