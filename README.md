@@ -147,6 +147,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [Colly](https://go-colly.org/) — Lightning-fast scraping framework for Go.
 - [MechanicalSoup](https://mechanicalsoup.readthedocs.io/) — Pythonic browser automation.
 - [Scrapling](https://github.com/AhmedKamal/scrapling) — Python scraping with anti-detection features.
+- [magpie](https://github.com/motherlodelab/magpie) — Fast, single-binary Go web scraper with clean Markdown output and schema-driven extraction.
 
 ---
 
