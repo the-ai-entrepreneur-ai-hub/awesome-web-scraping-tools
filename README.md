@@ -93,6 +93,7 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [Email Finder](https://apify.com/emastra/email-finder?fpr=bbquoh) — Find email addresses from domains.
 - [Company Data Enrichment](https://apify.com/apify/company-enrichment?fpr=bbquoh) — Enrich company data with website, social, and contact info.
 - [Crunchbase Scraper](https://apify.com/george.the.developer/unblockable-crunchbase-scraper-b2b-intelligence-leads?fpr=bbquoh) — Extract startup and funding data from Crunchbase.
+- [Leadsets](https://www.leadsets.ai) — API and MCP server that extracts structured content and open job listings from company websites and provides B2B people and company data.
 
 ---
 
