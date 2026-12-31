@@ -175,6 +175,8 @@ Whether you need to scrape social media, generate B2B leads, monitor news, or ex
 - [Playwright](https://playwright.dev/) — Cross-browser (Chrome, Firefox, WebKit).
 - [Cypress](https://www.cypress.io/) — E2E testing framework (also useful for scraping).
 - [Rod](https://go-rod.github.io/) — High-level Devtools driver for Go.
+- [nodriver](https://github.com/ultrafunkamsterdam/nodriver) — Async Python library that controls Chrome directly over CDP, successor to undetected-chromedriver.
+- [nodriver-compat](https://github.com/YasakaH/nodriver-compat) — Daily check that the latest nodriver still works with stable Chrome and Chrome Beta.
 
 ---
 
